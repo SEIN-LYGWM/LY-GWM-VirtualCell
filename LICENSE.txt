@@ -1,0 +1,48 @@
+LY-GWM Non-Commercial Research License 1.0
+License identifier: LicenseRef-LYGWM-NC-Research-1.0
+
+Copyright 2026 北京市密网信息科技有限公司. All rights reserved except
+the permissions expressly granted below.
+
+1. Covered materials
+This license covers the company's inference implementation, its released model
+parameters and graph, fixed inference preprocessing, and original documentation
+in this release. It does not cover third-party software or source experimental
+data, which retain their own terms identified in DATA_TERMS.txt.
+
+2. Research permission
+You may download, run, copy, study, modify, and redistribute the covered materials
+solely for non-commercial scientific research and reproducibility. You must retain
+this license and copyright notice, identify the release version and original
+creator, and clearly identify modifications. Redistributed covered materials and
+modified copies must retain the same non-commercial research limitation.
+
+3. Commercial uses
+This license grants no permission for commercial use, including paid services,
+sale or licensing of the covered materials, incorporation into commercial
+products, or research primarily intended for commercial advantage or monetary
+compensation. Those uses require a separate written license from
+北京市密网信息科技有限公司.
+
+4. Scope of disclosure
+The private training pipeline, training scripts, optimizer and random-generator
+states, RSI controller, operational credentials, and unpublished experiments are
+not supplied or licensed by this release. The grant above does not promise access
+to those materials. No trademark or endorsement rights are granted.
+
+5. No warranty
+The covered materials are supplied "AS IS", without warranties of merchantability,
+fitness for a particular purpose, accuracy, non-infringement, or experimental
+reliability. To the extent permitted by law, the licensor is not liable for loss
+or damage arising from their use. The release is an exploratory research artifact
+and does not establish clinical utility or independent scientific acceptance.
+
+6. Termination
+Permissions under this license terminate if you fail to comply with its terms.
+Rights arising independently under applicable law or a separate written agreement
+are not restricted by this license.
+
+This is a source-available non-commercial research license. It is not represented
+as an OSI-approved open-source license. Third-party experimental data carrying
+CC-BY-4.0 remain available under those upstream terms; this license does not add
+restrictions to those independent rights.
