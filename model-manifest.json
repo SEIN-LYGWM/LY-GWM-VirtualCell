@@ -1,0 +1,51 @@
+{
+  "schema": "lygwm-inference-release.1",
+  "version": "LYGWM-A54924H-ResearchPreview-0.1.0-dev04051",
+  "status": "exploratory_development_release",
+  "source_binding_sha256": "2771c85cb3a2786450035bf18549c72d7f2644bb043cc790378336392d09808d",
+  "source_ensemble_sha256": "c23d4619811c40cb5bad3d81fe44607d1d706b1543b52deb9bd336391814dda8",
+  "source_checkpoint_sha256": {
+    "42": "91cebd855ad70dcc5b781de6b17a73c0e4a7450e09a1c546eed651e9c286b055",
+    "2026": "37bf22424f8f6dff96f01abd07ca88bed33bcc49125500b2a3dabaa711a3186d",
+    "3407": "53dea2004518ac802777d512b4efdd6f1af06174d7d0afb59f37cf453325f92c"
+  },
+  "source_preprocessing_sha256": "b3e6e1c6b3923fa165c960326c739abd351e687ff9a0a28b56d8a123ac76bc00",
+  "seeds": [
+    42,
+    2026,
+    3407
+  ],
+  "seed_aggregation": "arithmetic_mean_predictions",
+  "independent_scientific_acceptance_passed": false,
+  "product_acceptance_status": "NOT_DELIVERED",
+  "training_pipeline_included": false,
+  "development_score_is_not_blind_test": true,
+  "license_status": "NON_COMMERCIAL_RESEARCH_ONLY",
+  "license_identifier": "LicenseRef-LYGWM-NC-Research-1.0",
+  "assets": {
+    "DATA_TERMS.txt": "52cc65c5987c876e2af7d67f9e443a9ad29818276ddb0e288bd63c7d9ed8ca6c",
+    "LICENSE.txt": "4bc15e031718bb7c095621b63d5844dc0749e2888e078ad102beb08cb564c6ae",
+    "MODEL_CARD.txt": "ff1224cd6c604030d93fd7a62610a455d93f16a1dc7e9434df6ba0265ac9877b",
+    "USAGE.txt": "c7da868606c278f81a7ca71656517d196cc7f3eb059955219fb1fccbd68dc896",
+    "assets/config.json": "eaa2e8f4f862f6729894089381b8d66f2398bfd38704504639e56368dd7e4155",
+    "assets/graph.npz": "c02aa55b962ee933fb7e1bde72bf4696503b7d7402a9ff38d21062ceb28cae84",
+    "assets/reconstruction.npz": "ae4958056aaf700b00144d3f83870dcef77868b49c2535a99d0126762d43f6a1",
+    "assets/seed-2026.npz": "6c8b41eefd7752cbe0915a50beaeb40fd3de51dcc6552150246967d67bd6ee98",
+    "assets/seed-3407.npz": "d7c4128e60a9818de59cf873cfaff759b62c70e19beae2e31d48e61336d122df",
+    "assets/seed-42.npz": "140d0cae1d123c4b3793c90401eb66dcefd8c067105f871f9a21307f44ffb401",
+    "benchmark/development.npz": "03b4c9046273837cd782f674d26bb4a51f8b31eb0ad0b184e553a394d9195e26",
+    "benchmark/replay-report.json": "4bdc6a410e8d70d1d42fdf5aa955af36b5661d003ed869d6d9012c601162dc7c",
+    "examples/engineering-expected.csv": "806e160315d1639f08488712fcae72583a5985b59ba80aff4bed3495ce5f2835",
+    "examples/engineering-input.json": "29ef605dd2af241576a217e81513ddeed8b362e07365f9beacb52793e187abe3",
+    "lygwm_infer/__init__.py": "301e8c88b8267b03d9a7e45bf153121173271846e12cd26e0763204a3dc2949a",
+    "lygwm_infer/__main__.py": "07cf5262831186f6161cc635b86034a6a76709ab2e008ee79c44e5526a813916",
+    "lygwm_infer/infer.py": "3c80f717c03dd67153c10a5132c911d650857920d2ccf317e70cf2a8c5705a89",
+    "lygwm_infer/model.py": "3f881d5355cdd81b18e2a8a8b172a6d3784db003d248d8eea59228c257092639",
+    "pyproject.toml": "0c6cfff4911b8d0002edaf4e0c69062fb1c672018c40668fc39fa63c371a0038",
+    "requirements.txt": "255ce3ef4b1aa3e8fda8c2cedc2708fa42a76c99eb5347e51501a8701093500b",
+    ".gitignore": "52f1744ad531b51f751b12d1022e378ee2be8a01c33861edfb5a4d155007e51b",
+    "README.rst": "c2b824f095f96183a99be2186af9456d230d9e86e261927c9cacc09139af60d3"
+  },
+  "release_artifact_revision": "github-reviewed-text.1",
+  "concept_reference_doi": "10.21203/rs.3.rs-8377767/v1"
+}

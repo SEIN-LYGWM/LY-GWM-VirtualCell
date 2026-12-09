@@ -1,0 +1,1295 @@
+{
+  "schema": "lygwm-publication-replay-report.1",
+  "status": "INFERENCE_EXPORT_DEVELOPMENT_REPLAY_PASS",
+  "version": "LYGWM-A54924H-ResearchPreview-0.1.0-dev04051",
+  "source_binding_sha256": "2771c85cb3a2786450035bf18549c72d7f2644bb043cc790378336392d09808d",
+  "rmse": 0.40508079955139237,
+  "compounds": 28,
+  "wells": 220,
+  "genes": 2000,
+  "source_model_max_absolute_difference": 0.0,
+  "archive_prediction_max_absolute_difference": 0.0,
+  "numerical_atol": 1e-06,
+  "numerical_rtol": 0,
+  "inference_only_parameters_by_seed": {
+    "42": 99136,
+    "2026": 99136,
+    "3407": 99136
+  },
+  "development_metrics": {
+    "rmse": 0.40508079955139237,
+    "direction": 0.7089681920059868,
+    "compounds": 28,
+    "wells": 220,
+    "direction_undefined_wells": 0,
+    "direction_undefined_compounds": 0,
+    "per_compound": {
+      "05bef87191d9809b2d03d1add91bbe056aa706a2e30ce211a56d494f5ba70d4b": {
+        "rmse": 0.27890704918059317,
+        "wells": 8,
+        "direction": 0.7319759055586424,
+        "direction_defined_wells": 8
+      },
+      "11d378c6820dc072951253c1607ee424e81bc5413003c7f02ee8b29abc2dcc73": {
+        "rmse": 0.38199765269060815,
+        "wells": 8,
+        "direction": 0.7129414476729445,
+        "direction_defined_wells": 8
+      },
+      "1725752ef017a2fe50eca65eefd7cbf7c2b8ffd37c262327f8d5293b42223e15": {
+        "rmse": 0.47788372886372865,
+        "wells": 8,
+        "direction": 0.7022740338358947,
+        "direction_defined_wells": 8
+      },
+      "1f858f451b50b089aa845b6125b59875210b524b5d4cf88fd65482c787b59d39": {
+        "rmse": 0.2894753414151532,
+        "wells": 8,
+        "direction": 0.7068794440688672,
+        "direction_defined_wells": 8
+      },
+      "21cf8f6e972332309e2eb13f48f23af6552c966cc3304ad267b79ac303f85909": {
+        "rmse": 0.2673282044754218,
+        "wells": 8,
+        "direction": 0.7666382112155465,
+        "direction_defined_wells": 8
+      },
+      "3dbf907b4530c81069bf58341c63b19d730ce0280f4f74aa22e8a876948b82f1": {
+        "rmse": 0.5541740710115446,
+        "wells": 8,
+        "direction": 0.7426295166837424,
+        "direction_defined_wells": 8
+      },
+      "3f8054ee5f2e47e7412e0772b1d79d00532711f12b6a47157eaa152a1a108eb8": {
+        "rmse": 0.27446608983632276,
+        "wells": 8,
+        "direction": 0.7128027055742467,
+        "direction_defined_wells": 8
+      },
+      "55e5b8a492256dcff7ec01742043878f7ea7ccd12e5d72ed22bc386ab6de2bed": {
+        "rmse": 0.2822928167579272,
+        "wells": 8,
+        "direction": 0.7187900092441327,
+        "direction_defined_wells": 8
+      },
+      "69cf91a53b75fa5cc609d65d0bce0add507c6fb4bd9d33a6f12d2dc27fb48ee4": {
+        "rmse": 0.28921441804385256,
+        "wells": 8,
+        "direction": 0.7192197491033706,
+        "direction_defined_wells": 8
+      },
+      "6a3e20c83e81c95b920b8c747c63a6822e41e35697ce5b95aea2670c70819a93": {
+        "rmse": 1.2969681052792243,
+        "wells": 4,
+        "direction": 0.6308638473368836,
+        "direction_defined_wells": 4
+      },
+      "71b91fb2c39eb563439cb4ea677e2c9607f00c53da7172840e0ceb19383f0695": {
+        "rmse": 0.3879329977622299,
+        "wells": 8,
+        "direction": 0.7165132537186683,
+        "direction_defined_wells": 8
+      },
+      "78b3376218b9c9fcc822fa0cd1fd326340e63c04e6d7c2b1e7b5e7a6967686c5": {
+        "rmse": 0.38353404667431984,
+        "wells": 8,
+        "direction": 0.6943116782240522,
+        "direction_defined_wells": 8
+      },
+      "7ce7920dc0899ac561948d746963ddc9fb74e311377bb342e296a254d61195b8": {
+        "rmse": 0.30087959442172824,
+        "wells": 8,
+        "direction": 0.7052777341433273,
+        "direction_defined_wells": 8
+      },
+      "8edac0840bf82d5a8347fd8beb3e46a983d9d8ef4914fd7bd08f925a808df363": {
+        "rmse": 0.28297985479081417,
+        "wells": 8,
+        "direction": 0.7184150638777116,
+        "direction_defined_wells": 8
+      },
+      "921e8c8807fd807f1b1dd5ebc7126467787a4b4a562570559f839a94e8f0c6ab": {
+        "rmse": 0.3149623191090373,
+        "wells": 8,
+        "direction": 0.7119925104538867,
+        "direction_defined_wells": 8
+      },
+      "9592d3ec2ed05aa3baf75983a1bf10b00266a5e2f524754baf6bdcc4ab30ec97": {
+        "rmse": 0.4526782080073239,
+        "wells": 8,
+        "direction": 0.6828497397872547,
+        "direction_defined_wells": 8
+      },
+      "9c876a8dfffb00926fec229a590923a1f4fa16cf7b67f77039edb1637a94718f": {
+        "rmse": 0.3669587153764363,
+        "wells": 8,
+        "direction": 0.711385103616797,
+        "direction_defined_wells": 8
+      },
+      "a7b76a219b05dbfee859efae31adf65d86fe86fb6d4270b657c7042cfbdf075e": {
+        "rmse": 0.2746989922696349,
+        "wells": 8,
+        "direction": 0.7291558247028285,
+        "direction_defined_wells": 8
+      },
+      "afbcb6204790d9f544d7abde926962de561da77ea5b728952d4a9b419f9fb32d": {
+        "rmse": 0.4491519023327372,
+        "wells": 8,
+        "direction": 0.6329005821675825,
+        "direction_defined_wells": 8
+      },
+      "c14175a65234f3bde66f163b34e20d0810dcba93d19251e24eeab4b6d845660c": {
+        "rmse": 0.31611963849937796,
+        "wells": 8,
+        "direction": 0.7221697662326041,
+        "direction_defined_wells": 8
+      },
+      "ca97598aa40f07c5971fa8309edf3469c4e841d00f05c65defdf16dc60425a17": {
+        "rmse": 0.6054252791549829,
+        "wells": 8,
+        "direction": 0.7668036926741453,
+        "direction_defined_wells": 8
+      },
+      "cc379d9df7af3d9120c003b478a1df94011799beff0cc77bab9954004fdfc90c": {
+        "rmse": 0.8461100240708097,
+        "wells": 8,
+        "direction": 0.6150908737658902,
+        "direction_defined_wells": 8
+      },
+      "d82e61fbf1b52b0a27eb1990f8ba55a5e8f333dc81ce04049b93c42ce0326560": {
+        "rmse": 0.2845845465358971,
+        "wells": 8,
+        "direction": 0.6855606050089662,
+        "direction_defined_wells": 8
+      },
+      "e48e27efc65400b36dabdd022e0795bc0196104640d39c15cf3de994b9010aba": {
+        "rmse": 0.3366271140399102,
+        "wells": 8,
+        "direction": 0.7091983742344091,
+        "direction_defined_wells": 8
+      },
+      "f266367b2780b0c370bc9ac8b5b8a2e0b20a02d9f544ba23e6773c21b65c14bb": {
+        "rmse": 0.49847482957750033,
+        "wells": 8,
+        "direction": 0.7316016119842295,
+        "direction_defined_wells": 8
+      },
+      "fa687107cdf21b4229eac6d30eec88c11e0ea4c6683dc8db8386358b5ac395d8": {
+        "rmse": 0.30446809209792103,
+        "wells": 8,
+        "direction": 0.7182430381320487,
+        "direction_defined_wells": 8
+      },
+      "fdb10e6b0c4171d15d65eac2cd8b2afb39a517957cefca653921303553100680": {
+        "rmse": 0.2778293430101726,
+        "wells": 8,
+        "direction": 0.7154992901306165,
+        "direction_defined_wells": 8
+      },
+      "ff31c9b9bacea30ac82cb9d0720d3887adff3d4e138275e6d046eb3944607877": {
+        "rmse": 0.2661394121537792,
+        "wells": 8,
+        "direction": 0.7391257630183422,
+        "direction_defined_wells": 8
+      }
+    }
+  },
+  "comparison_metrics": {
+    "graph_dense": {
+      "rmse": 0.40488615565351693,
+      "direction": 0.7090075598356007,
+      "compounds": 28,
+      "wells": 220,
+      "direction_undefined_wells": 0,
+      "direction_undefined_compounds": 0,
+      "per_compound": {
+        "05bef87191d9809b2d03d1add91bbe056aa706a2e30ce211a56d494f5ba70d4b": {
+          "rmse": 0.27782226791616993,
+          "wells": 8,
+          "direction": 0.733392207874598,
+          "direction_defined_wells": 8
+        },
+        "11d378c6820dc072951253c1607ee424e81bc5413003c7f02ee8b29abc2dcc73": {
+          "rmse": 0.38371516940883466,
+          "wells": 8,
+          "direction": 0.7102947090711074,
+          "direction_defined_wells": 8
+        },
+        "1725752ef017a2fe50eca65eefd7cbf7c2b8ffd37c262327f8d5293b42223e15": {
+          "rmse": 0.4769361271778527,
+          "wells": 8,
+          "direction": 0.7021685354347771,
+          "direction_defined_wells": 8
+        },
+        "1f858f451b50b089aa845b6125b59875210b524b5d4cf88fd65482c787b59d39": {
+          "rmse": 0.28821695784955736,
+          "wells": 8,
+          "direction": 0.7084009633128028,
+          "direction_defined_wells": 8
+        },
+        "21cf8f6e972332309e2eb13f48f23af6552c966cc3304ad267b79ac303f85909": {
+          "rmse": 0.2670745185739136,
+          "wells": 8,
+          "direction": 0.7659284869132433,
+          "direction_defined_wells": 8
+        },
+        "3dbf907b4530c81069bf58341c63b19d730ce0280f4f74aa22e8a876948b82f1": {
+          "rmse": 0.5621208264806454,
+          "wells": 8,
+          "direction": 0.7330601095662639,
+          "direction_defined_wells": 8
+        },
+        "3f8054ee5f2e47e7412e0772b1d79d00532711f12b6a47157eaa152a1a108eb8": {
+          "rmse": 0.2729753611295158,
+          "wells": 8,
+          "direction": 0.7132314547450592,
+          "direction_defined_wells": 8
+        },
+        "55e5b8a492256dcff7ec01742043878f7ea7ccd12e5d72ed22bc386ab6de2bed": {
+          "rmse": 0.28079976273484264,
+          "wells": 8,
+          "direction": 0.7173732812707683,
+          "direction_defined_wells": 8
+        },
+        "69cf91a53b75fa5cc609d65d0bce0add507c6fb4bd9d33a6f12d2dc27fb48ee4": {
+          "rmse": 0.2880372450018126,
+          "wells": 8,
+          "direction": 0.7203546581607286,
+          "direction_defined_wells": 8
+        },
+        "6a3e20c83e81c95b920b8c747c63a6822e41e35697ce5b95aea2670c70819a93": {
+          "rmse": 1.2953046772449563,
+          "wells": 4,
+          "direction": 0.6348767133350435,
+          "direction_defined_wells": 4
+        },
+        "71b91fb2c39eb563439cb4ea677e2c9607f00c53da7172840e0ceb19383f0695": {
+          "rmse": 0.3874541495194723,
+          "wells": 8,
+          "direction": 0.7196311759581997,
+          "direction_defined_wells": 8
+        },
+        "78b3376218b9c9fcc822fa0cd1fd326340e63c04e6d7c2b1e7b5e7a6967686c5": {
+          "rmse": 0.3844690659255083,
+          "wells": 8,
+          "direction": 0.6922787021066221,
+          "direction_defined_wells": 8
+        },
+        "7ce7920dc0899ac561948d746963ddc9fb74e311377bb342e296a254d61195b8": {
+          "rmse": 0.3050298092935241,
+          "wells": 8,
+          "direction": 0.7009700776607226,
+          "direction_defined_wells": 8
+        },
+        "8edac0840bf82d5a8347fd8beb3e46a983d9d8ef4914fd7bd08f925a808df363": {
+          "rmse": 0.2829708378533697,
+          "wells": 8,
+          "direction": 0.7183289088439533,
+          "direction_defined_wells": 8
+        },
+        "921e8c8807fd807f1b1dd5ebc7126467787a4b4a562570559f839a94e8f0c6ab": {
+          "rmse": 0.3156855857328571,
+          "wells": 8,
+          "direction": 0.707177807622831,
+          "direction_defined_wells": 8
+        },
+        "9592d3ec2ed05aa3baf75983a1bf10b00266a5e2f524754baf6bdcc4ab30ec97": {
+          "rmse": 0.4528233158991222,
+          "wells": 8,
+          "direction": 0.6836772228720516,
+          "direction_defined_wells": 8
+        },
+        "9c876a8dfffb00926fec229a590923a1f4fa16cf7b67f77039edb1637a94718f": {
+          "rmse": 0.36807779243013694,
+          "wells": 8,
+          "direction": 0.7110621804774477,
+          "direction_defined_wells": 8
+        },
+        "a7b76a219b05dbfee859efae31adf65d86fe86fb6d4270b657c7042cfbdf075e": {
+          "rmse": 0.274224341273104,
+          "wells": 8,
+          "direction": 0.7319289741098192,
+          "direction_defined_wells": 8
+        },
+        "afbcb6204790d9f544d7abde926962de561da77ea5b728952d4a9b419f9fb32d": {
+          "rmse": 0.45133304941224694,
+          "wells": 8,
+          "direction": 0.6313295734575697,
+          "direction_defined_wells": 8
+        },
+        "c14175a65234f3bde66f163b34e20d0810dcba93d19251e24eeab4b6d845660c": {
+          "rmse": 0.3143092204653526,
+          "wells": 8,
+          "direction": 0.7259614213748928,
+          "direction_defined_wells": 8
+        },
+        "ca97598aa40f07c5971fa8309edf3469c4e841d00f05c65defdf16dc60425a17": {
+          "rmse": 0.5966517402147465,
+          "wells": 8,
+          "direction": 0.7727384282876426,
+          "direction_defined_wells": 8
+        },
+        "cc379d9df7af3d9120c003b478a1df94011799beff0cc77bab9954004fdfc90c": {
+          "rmse": 0.8473369791731907,
+          "wells": 8,
+          "direction": 0.6140908164734622,
+          "direction_defined_wells": 8
+        },
+        "d82e61fbf1b52b0a27eb1990f8ba55a5e8f333dc81ce04049b93c42ce0326560": {
+          "rmse": 0.28409199490498,
+          "wells": 8,
+          "direction": 0.684419924256988,
+          "direction_defined_wells": 8
+        },
+        "e48e27efc65400b36dabdd022e0795bc0196104640d39c15cf3de994b9010aba": {
+          "rmse": 0.33667594834603853,
+          "wells": 8,
+          "direction": 0.7089343109422659,
+          "direction_defined_wells": 8
+        },
+        "f266367b2780b0c370bc9ac8b5b8a2e0b20a02d9f544ba23e6773c21b65c14bb": {
+          "rmse": 0.495137842403379,
+          "wells": 8,
+          "direction": 0.7356604382768961,
+          "direction_defined_wells": 8
+        },
+        "fa687107cdf21b4229eac6d30eec88c11e0ea4c6683dc8db8386358b5ac395d8": {
+          "rmse": 0.3044579103616215,
+          "wells": 8,
+          "direction": 0.7196576427036973,
+          "direction_defined_wells": 8
+        },
+        "fdb10e6b0c4171d15d65eac2cd8b2afb39a517957cefca653921303553100680": {
+          "rmse": 0.27749203057714916,
+          "wells": 8,
+          "direction": 0.7161279788654835,
+          "direction_defined_wells": 8
+        },
+        "ff31c9b9bacea30ac82cb9d0720d3887adff3d4e138275e6d046eb3944607877": {
+          "rmse": 0.2655878309945745,
+          "wells": 8,
+          "direction": 0.739154971421886,
+          "direction_defined_wells": 8
+        }
+      }
+    },
+    "self_five": {
+      "rmse": 0.40503303396680523,
+      "direction": 0.7088517218926309,
+      "compounds": 28,
+      "wells": 220,
+      "direction_undefined_wells": 0,
+      "direction_undefined_compounds": 0,
+      "per_compound": {
+        "05bef87191d9809b2d03d1add91bbe056aa706a2e30ce211a56d494f5ba70d4b": {
+          "rmse": 0.27909835050470044,
+          "wells": 8,
+          "direction": 0.7311840169693145,
+          "direction_defined_wells": 8
+        },
+        "11d378c6820dc072951253c1607ee424e81bc5413003c7f02ee8b29abc2dcc73": {
+          "rmse": 0.3814898289821229,
+          "wells": 8,
+          "direction": 0.7148925598203055,
+          "direction_defined_wells": 8
+        },
+        "1725752ef017a2fe50eca65eefd7cbf7c2b8ffd37c262327f8d5293b42223e15": {
+          "rmse": 0.47656283221252094,
+          "wells": 8,
+          "direction": 0.7035525675910295,
+          "direction_defined_wells": 8
+        },
+        "1f858f451b50b089aa845b6125b59875210b524b5d4cf88fd65482c787b59d39": {
+          "rmse": 0.2888915667010109,
+          "wells": 8,
+          "direction": 0.7087174265611873,
+          "direction_defined_wells": 8
+        },
+        "21cf8f6e972332309e2eb13f48f23af6552c966cc3304ad267b79ac303f85909": {
+          "rmse": 0.2670020769311807,
+          "wells": 8,
+          "direction": 0.7668762332271069,
+          "direction_defined_wells": 8
+        },
+        "3dbf907b4530c81069bf58341c63b19d730ce0280f4f74aa22e8a876948b82f1": {
+          "rmse": 0.5405206612667133,
+          "wells": 8,
+          "direction": 0.7640042605357652,
+          "direction_defined_wells": 8
+        },
+        "3f8054ee5f2e47e7412e0772b1d79d00532711f12b6a47157eaa152a1a108eb8": {
+          "rmse": 0.2739705586224734,
+          "wells": 8,
+          "direction": 0.7121334776924138,
+          "direction_defined_wells": 8
+        },
+        "55e5b8a492256dcff7ec01742043878f7ea7ccd12e5d72ed22bc386ab6de2bed": {
+          "rmse": 0.2829474829778813,
+          "wells": 8,
+          "direction": 0.717192976863353,
+          "direction_defined_wells": 8
+        },
+        "69cf91a53b75fa5cc609d65d0bce0add507c6fb4bd9d33a6f12d2dc27fb48ee4": {
+          "rmse": 0.2897225696965391,
+          "wells": 8,
+          "direction": 0.7184049878498537,
+          "direction_defined_wells": 8
+        },
+        "6a3e20c83e81c95b920b8c747c63a6822e41e35697ce5b95aea2670c70819a93": {
+          "rmse": 1.2957692728189714,
+          "wells": 4,
+          "direction": 0.631294851019927,
+          "direction_defined_wells": 4
+        },
+        "71b91fb2c39eb563439cb4ea677e2c9607f00c53da7172840e0ceb19383f0695": {
+          "rmse": 0.3871645382335271,
+          "wells": 8,
+          "direction": 0.7181604308494465,
+          "direction_defined_wells": 8
+        },
+        "78b3376218b9c9fcc822fa0cd1fd326340e63c04e6d7c2b1e7b5e7a6967686c5": {
+          "rmse": 0.3847482076629752,
+          "wells": 8,
+          "direction": 0.6922870806532377,
+          "direction_defined_wells": 8
+        },
+        "7ce7920dc0899ac561948d746963ddc9fb74e311377bb342e296a254d61195b8": {
+          "rmse": 0.3047600095767088,
+          "wells": 8,
+          "direction": 0.6965716312373845,
+          "direction_defined_wells": 8
+        },
+        "8edac0840bf82d5a8347fd8beb3e46a983d9d8ef4914fd7bd08f925a808df363": {
+          "rmse": 0.282825007343396,
+          "wells": 8,
+          "direction": 0.7172781047252075,
+          "direction_defined_wells": 8
+        },
+        "921e8c8807fd807f1b1dd5ebc7126467787a4b4a562570559f839a94e8f0c6ab": {
+          "rmse": 0.3158765841859223,
+          "wells": 8,
+          "direction": 0.7100179975013482,
+          "direction_defined_wells": 8
+        },
+        "9592d3ec2ed05aa3baf75983a1bf10b00266a5e2f524754baf6bdcc4ab30ec97": {
+          "rmse": 0.4536748940845097,
+          "wells": 8,
+          "direction": 0.6798223672973958,
+          "direction_defined_wells": 8
+        },
+        "9c876a8dfffb00926fec229a590923a1f4fa16cf7b67f77039edb1637a94718f": {
+          "rmse": 0.36841651120265545,
+          "wells": 8,
+          "direction": 0.7109370265089383,
+          "direction_defined_wells": 8
+        },
+        "a7b76a219b05dbfee859efae31adf65d86fe86fb6d4270b657c7042cfbdf075e": {
+          "rmse": 0.27595701495703784,
+          "wells": 8,
+          "direction": 0.7268930468058838,
+          "direction_defined_wells": 8
+        },
+        "afbcb6204790d9f544d7abde926962de561da77ea5b728952d4a9b419f9fb32d": {
+          "rmse": 0.44853165743147383,
+          "wells": 8,
+          "direction": 0.6349710609113112,
+          "direction_defined_wells": 8
+        },
+        "c14175a65234f3bde66f163b34e20d0810dcba93d19251e24eeab4b6d845660c": {
+          "rmse": 0.31587796088109804,
+          "wells": 8,
+          "direction": 0.7206527973159345,
+          "direction_defined_wells": 8
+        },
+        "ca97598aa40f07c5971fa8309edf3469c4e841d00f05c65defdf16dc60425a17": {
+          "rmse": 0.6104963775619459,
+          "wells": 8,
+          "direction": 0.760710188500093,
+          "direction_defined_wells": 8
+        },
+        "cc379d9df7af3d9120c003b478a1df94011799beff0cc77bab9954004fdfc90c": {
+          "rmse": 0.8469126685661101,
+          "wells": 8,
+          "direction": 0.6145107264062197,
+          "direction_defined_wells": 8
+        },
+        "d82e61fbf1b52b0a27eb1990f8ba55a5e8f333dc81ce04049b93c42ce0326560": {
+          "rmse": 0.2844375193468981,
+          "wells": 8,
+          "direction": 0.6857326801581458,
+          "direction_defined_wells": 8
+        },
+        "e48e27efc65400b36dabdd022e0795bc0196104640d39c15cf3de994b9010aba": {
+          "rmse": 0.33693292644638617,
+          "wells": 8,
+          "direction": 0.7087916444593897,
+          "direction_defined_wells": 8
+        },
+        "f266367b2780b0c370bc9ac8b5b8a2e0b20a02d9f544ba23e6773c21b65c14bb": {
+          "rmse": 0.49968668243763326,
+          "wells": 8,
+          "direction": 0.7283565250990327,
+          "direction_defined_wells": 8
+        },
+        "fa687107cdf21b4229eac6d30eec88c11e0ea4c6683dc8db8386358b5ac395d8": {
+          "rmse": 0.3039814808646507,
+          "wells": 8,
+          "direction": 0.7194031521886397,
+          "direction_defined_wells": 8
+        },
+        "fdb10e6b0c4171d15d65eac2cd8b2afb39a517957cefca653921303553100680": {
+          "rmse": 0.27830459462254364,
+          "wells": 8,
+          "direction": 0.7150833684334396,
+          "direction_defined_wells": 8
+        },
+        "ff31c9b9bacea30ac82cb9d0720d3887adff3d4e138275e6d046eb3944607877": {
+          "rmse": 0.26636511495095927,
+          "wells": 8,
+          "direction": 0.7394150258123546,
+          "direction_defined_wells": 8
+        }
+      }
+    },
+    "self_dense": {
+      "rmse": 0.4052982823809096,
+      "direction": 0.7082853487686346,
+      "compounds": 28,
+      "wells": 220,
+      "direction_undefined_wells": 0,
+      "direction_undefined_compounds": 0,
+      "per_compound": {
+        "05bef87191d9809b2d03d1add91bbe056aa706a2e30ce211a56d494f5ba70d4b": {
+          "rmse": 0.2785047965892232,
+          "wells": 8,
+          "direction": 0.7341966135457889,
+          "direction_defined_wells": 8
+        },
+        "11d378c6820dc072951253c1607ee424e81bc5413003c7f02ee8b29abc2dcc73": {
+          "rmse": 0.3843003231617738,
+          "wells": 8,
+          "direction": 0.7086302084571177,
+          "direction_defined_wells": 8
+        },
+        "1725752ef017a2fe50eca65eefd7cbf7c2b8ffd37c262327f8d5293b42223e15": {
+          "rmse": 0.47620022770478754,
+          "wells": 8,
+          "direction": 0.7043100610225623,
+          "direction_defined_wells": 8
+        },
+        "1f858f451b50b089aa845b6125b59875210b524b5d4cf88fd65482c787b59d39": {
+          "rmse": 0.2861253056820881,
+          "wells": 8,
+          "direction": 0.7097677872091748,
+          "direction_defined_wells": 8
+        },
+        "21cf8f6e972332309e2eb13f48f23af6552c966cc3304ad267b79ac303f85909": {
+          "rmse": 0.26690613268199037,
+          "wells": 8,
+          "direction": 0.765933525765024,
+          "direction_defined_wells": 8
+        },
+        "3dbf907b4530c81069bf58341c63b19d730ce0280f4f74aa22e8a876948b82f1": {
+          "rmse": 0.565857378230299,
+          "wells": 8,
+          "direction": 0.7258596623847511,
+          "direction_defined_wells": 8
+        },
+        "3f8054ee5f2e47e7412e0772b1d79d00532711f12b6a47157eaa152a1a108eb8": {
+          "rmse": 0.27296333202977313,
+          "wells": 8,
+          "direction": 0.7127680026064886,
+          "direction_defined_wells": 8
+        },
+        "55e5b8a492256dcff7ec01742043878f7ea7ccd12e5d72ed22bc386ab6de2bed": {
+          "rmse": 0.28157129615890264,
+          "wells": 8,
+          "direction": 0.7178870652968852,
+          "direction_defined_wells": 8
+        },
+        "69cf91a53b75fa5cc609d65d0bce0add507c6fb4bd9d33a6f12d2dc27fb48ee4": {
+          "rmse": 0.2885272550157716,
+          "wells": 8,
+          "direction": 0.7198900860908373,
+          "direction_defined_wells": 8
+        },
+        "6a3e20c83e81c95b920b8c747c63a6822e41e35697ce5b95aea2670c70819a93": {
+          "rmse": 1.2979971354331987,
+          "wells": 4,
+          "direction": 0.6307996846620378,
+          "direction_defined_wells": 4
+        },
+        "71b91fb2c39eb563439cb4ea677e2c9607f00c53da7172840e0ceb19383f0695": {
+          "rmse": 0.3873038215100427,
+          "wells": 8,
+          "direction": 0.7195121861346114,
+          "direction_defined_wells": 8
+        },
+        "78b3376218b9c9fcc822fa0cd1fd326340e63c04e6d7c2b1e7b5e7a6967686c5": {
+          "rmse": 0.38649305965099434,
+          "wells": 8,
+          "direction": 0.6904869888835203,
+          "direction_defined_wells": 8
+        },
+        "7ce7920dc0899ac561948d746963ddc9fb74e311377bb342e296a254d61195b8": {
+          "rmse": 0.3007541831056777,
+          "wells": 8,
+          "direction": 0.7032244945444388,
+          "direction_defined_wells": 8
+        },
+        "8edac0840bf82d5a8347fd8beb3e46a983d9d8ef4914fd7bd08f925a808df363": {
+          "rmse": 0.2833557766251175,
+          "wells": 8,
+          "direction": 0.7163000274105722,
+          "direction_defined_wells": 8
+        },
+        "921e8c8807fd807f1b1dd5ebc7126467787a4b4a562570559f839a94e8f0c6ab": {
+          "rmse": 0.3198867988943904,
+          "wells": 8,
+          "direction": 0.702109091868222,
+          "direction_defined_wells": 8
+        },
+        "9592d3ec2ed05aa3baf75983a1bf10b00266a5e2f524754baf6bdcc4ab30ec97": {
+          "rmse": 0.45176512540959557,
+          "wells": 8,
+          "direction": 0.6856716149052647,
+          "direction_defined_wells": 8
+        },
+        "9c876a8dfffb00926fec229a590923a1f4fa16cf7b67f77039edb1637a94718f": {
+          "rmse": 0.36808426355720386,
+          "wells": 8,
+          "direction": 0.7108213390221783,
+          "direction_defined_wells": 8
+        },
+        "a7b76a219b05dbfee859efae31adf65d86fe86fb6d4270b657c7042cfbdf075e": {
+          "rmse": 0.27425507714001635,
+          "wells": 8,
+          "direction": 0.7311166137198046,
+          "direction_defined_wells": 8
+        },
+        "afbcb6204790d9f544d7abde926962de561da77ea5b728952d4a9b419f9fb32d": {
+          "rmse": 0.448857380183036,
+          "wells": 8,
+          "direction": 0.6360749131253445,
+          "direction_defined_wells": 8
+        },
+        "c14175a65234f3bde66f163b34e20d0810dcba93d19251e24eeab4b6d845660c": {
+          "rmse": 0.31512813301587644,
+          "wells": 8,
+          "direction": 0.7251246298400851,
+          "direction_defined_wells": 8
+        },
+        "ca97598aa40f07c5971fa8309edf3469c4e841d00f05c65defdf16dc60425a17": {
+          "rmse": 0.6028399984386431,
+          "wells": 8,
+          "direction": 0.7659841877769851,
+          "direction_defined_wells": 8
+        },
+        "cc379d9df7af3d9120c003b478a1df94011799beff0cc77bab9954004fdfc90c": {
+          "rmse": 0.8496980697363209,
+          "wells": 8,
+          "direction": 0.6099757578484198,
+          "direction_defined_wells": 8
+        },
+        "d82e61fbf1b52b0a27eb1990f8ba55a5e8f333dc81ce04049b93c42ce0326560": {
+          "rmse": 0.28453809836997235,
+          "wells": 8,
+          "direction": 0.6843180959834627,
+          "direction_defined_wells": 8
+        },
+        "e48e27efc65400b36dabdd022e0795bc0196104640d39c15cf3de994b9010aba": {
+          "rmse": 0.33705936265708636,
+          "wells": 8,
+          "direction": 0.7105460984526604,
+          "direction_defined_wells": 8
+        },
+        "f266367b2780b0c370bc9ac8b5b8a2e0b20a02d9f544ba23e6773c21b65c14bb": {
+          "rmse": 0.4903676503713271,
+          "wells": 8,
+          "direction": 0.7372777712988045,
+          "direction_defined_wells": 8
+        },
+        "fa687107cdf21b4229eac6d30eec88c11e0ea4c6683dc8db8386358b5ac395d8": {
+          "rmse": 0.3053633149597181,
+          "wells": 8,
+          "direction": 0.7188590029989386,
+          "direction_defined_wells": 8
+        },
+        "fdb10e6b0c4171d15d65eac2cd8b2afb39a517957cefca653921303553100680": {
+          "rmse": 0.27817487730847756,
+          "wells": 8,
+          "direction": 0.713572374792132,
+          "direction_defined_wells": 8
+        },
+        "ff31c9b9bacea30ac82cb9d0720d3887adff3d4e138275e6d046eb3944607877": {
+          "rmse": 0.2654737330441641,
+          "wells": 8,
+          "direction": 0.7409718798756556,
+          "direction_defined_wells": 8
+        }
+      }
+    },
+    "random_five": {
+      "rmse": 0.4061436166329799,
+      "direction": 0.706982092463312,
+      "compounds": 28,
+      "wells": 220,
+      "direction_undefined_wells": 0,
+      "direction_undefined_compounds": 0,
+      "per_compound": {
+        "05bef87191d9809b2d03d1add91bbe056aa706a2e30ce211a56d494f5ba70d4b": {
+          "rmse": 0.28015094253812833,
+          "wells": 8,
+          "direction": 0.7251793881380808,
+          "direction_defined_wells": 8
+        },
+        "11d378c6820dc072951253c1607ee424e81bc5413003c7f02ee8b29abc2dcc73": {
+          "rmse": 0.381523788571937,
+          "wells": 8,
+          "direction": 0.712302270444056,
+          "direction_defined_wells": 8
+        },
+        "1725752ef017a2fe50eca65eefd7cbf7c2b8ffd37c262327f8d5293b42223e15": {
+          "rmse": 0.4774586249886057,
+          "wells": 8,
+          "direction": 0.7024120677617698,
+          "direction_defined_wells": 8
+        },
+        "1f858f451b50b089aa845b6125b59875210b524b5d4cf88fd65482c787b59d39": {
+          "rmse": 0.28670763064703453,
+          "wells": 8,
+          "direction": 0.7098116937629253,
+          "direction_defined_wells": 8
+        },
+        "21cf8f6e972332309e2eb13f48f23af6552c966cc3304ad267b79ac303f85909": {
+          "rmse": 0.2658106920190191,
+          "wells": 8,
+          "direction": 0.7696528408646429,
+          "direction_defined_wells": 8
+        },
+        "3dbf907b4530c81069bf58341c63b19d730ce0280f4f74aa22e8a876948b82f1": {
+          "rmse": 0.5681707222043328,
+          "wells": 8,
+          "direction": 0.7245355087636756,
+          "direction_defined_wells": 8
+        },
+        "3f8054ee5f2e47e7412e0772b1d79d00532711f12b6a47157eaa152a1a108eb8": {
+          "rmse": 0.27334646895749753,
+          "wells": 8,
+          "direction": 0.7142175738067862,
+          "direction_defined_wells": 8
+        },
+        "55e5b8a492256dcff7ec01742043878f7ea7ccd12e5d72ed22bc386ab6de2bed": {
+          "rmse": 0.28264460244707157,
+          "wells": 8,
+          "direction": 0.7170798307714279,
+          "direction_defined_wells": 8
+        },
+        "69cf91a53b75fa5cc609d65d0bce0add507c6fb4bd9d33a6f12d2dc27fb48ee4": {
+          "rmse": 0.2885224090715087,
+          "wells": 8,
+          "direction": 0.7204433772372616,
+          "direction_defined_wells": 8
+        },
+        "6a3e20c83e81c95b920b8c747c63a6822e41e35697ce5b95aea2670c70819a93": {
+          "rmse": 1.2978452870364254,
+          "wells": 4,
+          "direction": 0.6280093628911774,
+          "direction_defined_wells": 4
+        },
+        "71b91fb2c39eb563439cb4ea677e2c9607f00c53da7172840e0ceb19383f0695": {
+          "rmse": 0.387926452175721,
+          "wells": 8,
+          "direction": 0.717164470323552,
+          "direction_defined_wells": 8
+        },
+        "78b3376218b9c9fcc822fa0cd1fd326340e63c04e6d7c2b1e7b5e7a6967686c5": {
+          "rmse": 0.38339193466087634,
+          "wells": 8,
+          "direction": 0.6913238804513615,
+          "direction_defined_wells": 8
+        },
+        "7ce7920dc0899ac561948d746963ddc9fb74e311377bb342e296a254d61195b8": {
+          "rmse": 0.29963221592643463,
+          "wells": 8,
+          "direction": 0.7035776171494952,
+          "direction_defined_wells": 8
+        },
+        "8edac0840bf82d5a8347fd8beb3e46a983d9d8ef4914fd7bd08f925a808df363": {
+          "rmse": 0.2825144819754645,
+          "wells": 8,
+          "direction": 0.7191848784786121,
+          "direction_defined_wells": 8
+        },
+        "921e8c8807fd807f1b1dd5ebc7126467787a4b4a562570559f839a94e8f0c6ab": {
+          "rmse": 0.31543383873471176,
+          "wells": 8,
+          "direction": 0.7094256094115174,
+          "direction_defined_wells": 8
+        },
+        "9592d3ec2ed05aa3baf75983a1bf10b00266a5e2f524754baf6bdcc4ab30ec97": {
+          "rmse": 0.4527166263615069,
+          "wells": 8,
+          "direction": 0.6806557910981472,
+          "direction_defined_wells": 8
+        },
+        "9c876a8dfffb00926fec229a590923a1f4fa16cf7b67f77039edb1637a94718f": {
+          "rmse": 0.36802256247167325,
+          "wells": 8,
+          "direction": 0.7111703669977947,
+          "direction_defined_wells": 8
+        },
+        "a7b76a219b05dbfee859efae31adf65d86fe86fb6d4270b657c7042cfbdf075e": {
+          "rmse": 0.2757948116715667,
+          "wells": 8,
+          "direction": 0.727678633682016,
+          "direction_defined_wells": 8
+        },
+        "afbcb6204790d9f544d7abde926962de561da77ea5b728952d4a9b419f9fb32d": {
+          "rmse": 0.4467990982982495,
+          "wells": 8,
+          "direction": 0.6380243428200637,
+          "direction_defined_wells": 8
+        },
+        "c14175a65234f3bde66f163b34e20d0810dcba93d19251e24eeab4b6d845660c": {
+          "rmse": 0.3131924538395725,
+          "wells": 8,
+          "direction": 0.7250316293567072,
+          "direction_defined_wells": 8
+        },
+        "ca97598aa40f07c5971fa8309edf3469c4e841d00f05c65defdf16dc60425a17": {
+          "rmse": 0.6198622191503299,
+          "wells": 8,
+          "direction": 0.7513300530963717,
+          "direction_defined_wells": 8
+        },
+        "cc379d9df7af3d9120c003b478a1df94011799beff0cc77bab9954004fdfc90c": {
+          "rmse": 0.849865734907683,
+          "wells": 8,
+          "direction": 0.6104060274076986,
+          "direction_defined_wells": 8
+        },
+        "d82e61fbf1b52b0a27eb1990f8ba55a5e8f333dc81ce04049b93c42ce0326560": {
+          "rmse": 0.28305883721607783,
+          "wells": 8,
+          "direction": 0.6865711640221422,
+          "direction_defined_wells": 8
+        },
+        "e48e27efc65400b36dabdd022e0795bc0196104640d39c15cf3de994b9010aba": {
+          "rmse": 0.3373757671756582,
+          "wells": 8,
+          "direction": 0.7085757194267971,
+          "direction_defined_wells": 8
+        },
+        "f266367b2780b0c370bc9ac8b5b8a2e0b20a02d9f544ba23e6773c21b65c14bb": {
+          "rmse": 0.5023883459270684,
+          "wells": 8,
+          "direction": 0.7285294060752114,
+          "direction_defined_wells": 8
+        },
+        "fa687107cdf21b4229eac6d30eec88c11e0ea4c6683dc8db8386358b5ac395d8": {
+          "rmse": 0.30663988156528266,
+          "wells": 8,
+          "direction": 0.7130467707373218,
+          "direction_defined_wells": 8
+        },
+        "fdb10e6b0c4171d15d65eac2cd8b2afb39a517957cefca653921303553100680": {
+          "rmse": 0.27822973242694227,
+          "wells": 8,
+          "direction": 0.713708423334469,
+          "direction_defined_wells": 8
+        },
+        "ff31c9b9bacea30ac82cb9d0720d3887adff3d4e138275e6d046eb3944607877": {
+          "rmse": 0.2669951027570567,
+          "wells": 8,
+          "direction": 0.736449890661653,
+          "direction_defined_wells": 8
+        }
+      }
+    },
+    "conventional_mlp": {
+      "rmse": 0.40320459925679153,
+      "direction": 0.7114659979404486,
+      "compounds": 28,
+      "wells": 220,
+      "direction_undefined_wells": 0,
+      "direction_undefined_compounds": 0,
+      "per_compound": {
+        "05bef87191d9809b2d03d1add91bbe056aa706a2e30ce211a56d494f5ba70d4b": {
+          "rmse": 0.28354450079764065,
+          "wells": 8,
+          "direction": 0.7171287177264233,
+          "direction_defined_wells": 8
+        },
+        "11d378c6820dc072951253c1607ee424e81bc5413003c7f02ee8b29abc2dcc73": {
+          "rmse": 0.4090731156947474,
+          "wells": 8,
+          "direction": 0.693538056877067,
+          "direction_defined_wells": 8
+        },
+        "1725752ef017a2fe50eca65eefd7cbf7c2b8ffd37c262327f8d5293b42223e15": {
+          "rmse": 0.49262202164997326,
+          "wells": 8,
+          "direction": 0.6727942413861606,
+          "direction_defined_wells": 8
+        },
+        "1f858f451b50b089aa845b6125b59875210b524b5d4cf88fd65482c787b59d39": {
+          "rmse": 0.27408099318080026,
+          "wells": 8,
+          "direction": 0.7304721112756232,
+          "direction_defined_wells": 8
+        },
+        "21cf8f6e972332309e2eb13f48f23af6552c966cc3304ad267b79ac303f85909": {
+          "rmse": 0.27065463845202475,
+          "wells": 8,
+          "direction": 0.7577682902287015,
+          "direction_defined_wells": 8
+        },
+        "3dbf907b4530c81069bf58341c63b19d730ce0280f4f74aa22e8a876948b82f1": {
+          "rmse": 0.5909844409390771,
+          "wells": 8,
+          "direction": 0.7057474769900288,
+          "direction_defined_wells": 8
+        },
+        "3f8054ee5f2e47e7412e0772b1d79d00532711f12b6a47157eaa152a1a108eb8": {
+          "rmse": 0.26789955552888456,
+          "wells": 8,
+          "direction": 0.724910491548221,
+          "direction_defined_wells": 8
+        },
+        "55e5b8a492256dcff7ec01742043878f7ea7ccd12e5d72ed22bc386ab6de2bed": {
+          "rmse": 0.27601304643976,
+          "wells": 8,
+          "direction": 0.7282512524612423,
+          "direction_defined_wells": 8
+        },
+        "69cf91a53b75fa5cc609d65d0bce0add507c6fb4bd9d33a6f12d2dc27fb48ee4": {
+          "rmse": 0.2845209964686999,
+          "wells": 8,
+          "direction": 0.7259320269488342,
+          "direction_defined_wells": 8
+        },
+        "6a3e20c83e81c95b920b8c747c63a6822e41e35697ce5b95aea2670c70819a93": {
+          "rmse": 1.3228521274372536,
+          "wells": 4,
+          "direction": 0.6017806721104009,
+          "direction_defined_wells": 4
+        },
+        "71b91fb2c39eb563439cb4ea677e2c9607f00c53da7172840e0ceb19383f0695": {
+          "rmse": 0.38428582560207397,
+          "wells": 8,
+          "direction": 0.7226045460255569,
+          "direction_defined_wells": 8
+        },
+        "78b3376218b9c9fcc822fa0cd1fd326340e63c04e6d7c2b1e7b5e7a6967686c5": {
+          "rmse": 0.37463304611284176,
+          "wells": 8,
+          "direction": 0.7126995119103072,
+          "direction_defined_wells": 8
+        },
+        "7ce7920dc0899ac561948d746963ddc9fb74e311377bb342e296a254d61195b8": {
+          "rmse": 0.3034080538385669,
+          "wells": 8,
+          "direction": 0.7001323598023574,
+          "direction_defined_wells": 8
+        },
+        "8edac0840bf82d5a8347fd8beb3e46a983d9d8ef4914fd7bd08f925a808df363": {
+          "rmse": 0.27831405780333285,
+          "wells": 8,
+          "direction": 0.7295062852532501,
+          "direction_defined_wells": 8
+        },
+        "921e8c8807fd807f1b1dd5ebc7126467787a4b4a562570559f839a94e8f0c6ab": {
+          "rmse": 0.30721661167667513,
+          "wells": 8,
+          "direction": 0.7223253917870358,
+          "direction_defined_wells": 8
+        },
+        "9592d3ec2ed05aa3baf75983a1bf10b00266a5e2f524754baf6bdcc4ab30ec97": {
+          "rmse": 0.4419812703250622,
+          "wells": 8,
+          "direction": 0.6976405843823443,
+          "direction_defined_wells": 8
+        },
+        "9c876a8dfffb00926fec229a590923a1f4fa16cf7b67f77039edb1637a94718f": {
+          "rmse": 0.36856820161612525,
+          "wells": 8,
+          "direction": 0.7324132380209307,
+          "direction_defined_wells": 8
+        },
+        "a7b76a219b05dbfee859efae31adf65d86fe86fb6d4270b657c7042cfbdf075e": {
+          "rmse": 0.2803426314482077,
+          "wells": 8,
+          "direction": 0.7201336950218876,
+          "direction_defined_wells": 8
+        },
+        "afbcb6204790d9f544d7abde926962de561da77ea5b728952d4a9b419f9fb32d": {
+          "rmse": 0.4518903620198792,
+          "wells": 8,
+          "direction": 0.6373558755289517,
+          "direction_defined_wells": 8
+        },
+        "c14175a65234f3bde66f163b34e20d0810dcba93d19251e24eeab4b6d845660c": {
+          "rmse": 0.3150957259442022,
+          "wells": 8,
+          "direction": 0.7221579369051623,
+          "direction_defined_wells": 8
+        },
+        "ca97598aa40f07c5971fa8309edf3469c4e841d00f05c65defdf16dc60425a17": {
+          "rmse": 0.5165798314191218,
+          "wells": 8,
+          "direction": 0.8186966569820369,
+          "direction_defined_wells": 8
+        },
+        "cc379d9df7af3d9120c003b478a1df94011799beff0cc77bab9954004fdfc90c": {
+          "rmse": 0.8658483622419686,
+          "wells": 8,
+          "direction": 0.6114407601923093,
+          "direction_defined_wells": 8
+        },
+        "d82e61fbf1b52b0a27eb1990f8ba55a5e8f333dc81ce04049b93c42ce0326560": {
+          "rmse": 0.26797243941734394,
+          "wells": 8,
+          "direction": 0.7191027191936605,
+          "direction_defined_wells": 8
+        },
+        "e48e27efc65400b36dabdd022e0795bc0196104640d39c15cf3de994b9010aba": {
+          "rmse": 0.34374071103954484,
+          "wells": 8,
+          "direction": 0.6979692487840472,
+          "direction_defined_wells": 8
+        },
+        "f266367b2780b0c370bc9ac8b5b8a2e0b20a02d9f544ba23e6773c21b65c14bb": {
+          "rmse": 0.46221823302083004,
+          "wells": 8,
+          "direction": 0.7554876268784758,
+          "direction_defined_wells": 8
+        },
+        "fa687107cdf21b4229eac6d30eec88c11e0ea4c6683dc8db8386358b5ac395d8": {
+          "rmse": 0.2990622630437904,
+          "wells": 8,
+          "direction": 0.7269123477297011,
+          "direction_defined_wells": 8
+        },
+        "fdb10e6b0c4171d15d65eac2cd8b2afb39a517957cefca653921303553100680": {
+          "rmse": 0.283036579008375,
+          "wells": 8,
+          "direction": 0.7113555331597536,
+          "direction_defined_wells": 8
+        },
+        "ff31c9b9bacea30ac82cb9d0720d3887adff3d4e138275e6d046eb3944607877": {
+          "rmse": 0.2732891370233621,
+          "wells": 8,
+          "direction": 0.7247902872220875,
+          "direction_defined_wells": 8
+        }
+      }
+    },
+    "zero_change": {
+      "rmse": 0.45481856843616253,
+      "direction": 0.0,
+      "compounds": 28,
+      "wells": 220,
+      "direction_undefined_wells": 0,
+      "direction_undefined_compounds": 0,
+      "per_compound": {
+        "05bef87191d9809b2d03d1add91bbe056aa706a2e30ce211a56d494f5ba70d4b": {
+          "rmse": 0.32672659412324256,
+          "wells": 8,
+          "direction": 0.0,
+          "direction_defined_wells": 8
+        },
+        "11d378c6820dc072951253c1607ee424e81bc5413003c7f02ee8b29abc2dcc73": {
+          "rmse": 0.43297235280620505,
+          "wells": 8,
+          "direction": 0.0,
+          "direction_defined_wells": 8
+        },
+        "1725752ef017a2fe50eca65eefd7cbf7c2b8ffd37c262327f8d5293b42223e15": {
+          "rmse": 0.5253356302828088,
+          "wells": 8,
+          "direction": 0.0,
+          "direction_defined_wells": 8
+        },
+        "1f858f451b50b089aa845b6125b59875210b524b5d4cf88fd65482c787b59d39": {
+          "rmse": 0.32112975357041057,
+          "wells": 8,
+          "direction": 0.0,
+          "direction_defined_wells": 8
+        },
+        "21cf8f6e972332309e2eb13f48f23af6552c966cc3304ad267b79ac303f85909": {
+          "rmse": 0.32400238384294455,
+          "wells": 8,
+          "direction": 0.0,
+          "direction_defined_wells": 8
+        },
+        "3dbf907b4530c81069bf58341c63b19d730ce0280f4f74aa22e8a876948b82f1": {
+          "rmse": 0.653814962050554,
+          "wells": 8,
+          "direction": 0.0,
+          "direction_defined_wells": 8
+        },
+        "3f8054ee5f2e47e7412e0772b1d79d00532711f12b6a47157eaa152a1a108eb8": {
+          "rmse": 0.3157943647611392,
+          "wells": 8,
+          "direction": 0.0,
+          "direction_defined_wells": 8
+        },
+        "55e5b8a492256dcff7ec01742043878f7ea7ccd12e5d72ed22bc386ab6de2bed": {
+          "rmse": 0.31857091567967394,
+          "wells": 8,
+          "direction": 0.0,
+          "direction_defined_wells": 8
+        },
+        "69cf91a53b75fa5cc609d65d0bce0add507c6fb4bd9d33a6f12d2dc27fb48ee4": {
+          "rmse": 0.32907713675521144,
+          "wells": 8,
+          "direction": 0.0,
+          "direction_defined_wells": 8
+        },
+        "6a3e20c83e81c95b920b8c747c63a6822e41e35697ce5b95aea2670c70819a93": {
+          "rmse": 1.342984982083934,
+          "wells": 4,
+          "direction": 0.0,
+          "direction_defined_wells": 4
+        },
+        "71b91fb2c39eb563439cb4ea677e2c9607f00c53da7172840e0ceb19383f0695": {
+          "rmse": 0.4388016058562237,
+          "wells": 8,
+          "direction": 0.0,
+          "direction_defined_wells": 8
+        },
+        "78b3376218b9c9fcc822fa0cd1fd326340e63c04e6d7c2b1e7b5e7a6967686c5": {
+          "rmse": 0.4244263461220388,
+          "wells": 8,
+          "direction": 0.0,
+          "direction_defined_wells": 8
+        },
+        "7ce7920dc0899ac561948d746963ddc9fb74e311377bb342e296a254d61195b8": {
+          "rmse": 0.33693118862106053,
+          "wells": 8,
+          "direction": 0.0,
+          "direction_defined_wells": 8
+        },
+        "8edac0840bf82d5a8347fd8beb3e46a983d9d8ef4914fd7bd08f925a808df363": {
+          "rmse": 0.326521151293247,
+          "wells": 8,
+          "direction": 0.0,
+          "direction_defined_wells": 8
+        },
+        "921e8c8807fd807f1b1dd5ebc7126467787a4b4a562570559f839a94e8f0c6ab": {
+          "rmse": 0.3579691424176288,
+          "wells": 8,
+          "direction": 0.0,
+          "direction_defined_wells": 8
+        },
+        "9592d3ec2ed05aa3baf75983a1bf10b00266a5e2f524754baf6bdcc4ab30ec97": {
+          "rmse": 0.48722536938743927,
+          "wells": 8,
+          "direction": 0.0,
+          "direction_defined_wells": 8
+        },
+        "9c876a8dfffb00926fec229a590923a1f4fa16cf7b67f77039edb1637a94718f": {
+          "rmse": 0.4242521484828468,
+          "wells": 8,
+          "direction": 0.0,
+          "direction_defined_wells": 8
+        },
+        "a7b76a219b05dbfee859efae31adf65d86fe86fb6d4270b657c7042cfbdf075e": {
+          "rmse": 0.32294291420874655,
+          "wells": 8,
+          "direction": 0.0,
+          "direction_defined_wells": 8
+        },
+        "afbcb6204790d9f544d7abde926962de561da77ea5b728952d4a9b419f9fb32d": {
+          "rmse": 0.474376832049833,
+          "wells": 8,
+          "direction": 0.0,
+          "direction_defined_wells": 8
+        },
+        "c14175a65234f3bde66f163b34e20d0810dcba93d19251e24eeab4b6d845660c": {
+          "rmse": 0.36744983899325895,
+          "wells": 8,
+          "direction": 0.0,
+          "direction_defined_wells": 8
+        },
+        "ca97598aa40f07c5971fa8309edf3469c4e841d00f05c65defdf16dc60425a17": {
+          "rmse": 0.721980674104689,
+          "wells": 8,
+          "direction": 0.0,
+          "direction_defined_wells": 8
+        },
+        "cc379d9df7af3d9120c003b478a1df94011799beff0cc77bab9954004fdfc90c": {
+          "rmse": 0.8920371561661822,
+          "wells": 8,
+          "direction": 0.0,
+          "direction_defined_wells": 8
+        },
+        "d82e61fbf1b52b0a27eb1990f8ba55a5e8f333dc81ce04049b93c42ce0326560": {
+          "rmse": 0.3136506208336908,
+          "wells": 8,
+          "direction": 0.0,
+          "direction_defined_wells": 8
+        },
+        "e48e27efc65400b36dabdd022e0795bc0196104640d39c15cf3de994b9010aba": {
+          "rmse": 0.3864465238689946,
+          "wells": 8,
+          "direction": 0.0,
+          "direction_defined_wells": 8
+        },
+        "f266367b2780b0c370bc9ac8b5b8a2e0b20a02d9f544ba23e6773c21b65c14bb": {
+          "rmse": 0.5772412089186567,
+          "wells": 8,
+          "direction": 0.0,
+          "direction_defined_wells": 8
+        },
+        "fa687107cdf21b4229eac6d30eec88c11e0ea4c6683dc8db8386358b5ac395d8": {
+          "rmse": 0.35113213269322385,
+          "wells": 8,
+          "direction": 0.0,
+          "direction_defined_wells": 8
+        },
+        "fdb10e6b0c4171d15d65eac2cd8b2afb39a517957cefca653921303553100680": {
+          "rmse": 0.32478138232427467,
+          "wells": 8,
+          "direction": 0.0,
+          "direction_defined_wells": 8
+        },
+        "ff31c9b9bacea30ac82cb9d0720d3887adff3d4e138275e6d046eb3944607877": {
+          "rmse": 0.3163446039143911,
+          "wells": 8,
+          "direction": 0.0,
+          "direction_defined_wells": 8
+        }
+      }
+    }
+  },
+  "new_input_cli": "PASS",
+  "graph_forward_calls_per_seed": 1,
+  "development_benchmark_cli": "PASS",
+  "reordered_input_bit_exact": true,
+  "cold_reload_bit_exact": true,
+  "rejected_unsupported_inputs": [
+    "dose",
+    "cell_line",
+    "time_hours",
+    "dose_unit",
+    "gene_ids",
+    "control_log1p_cpm",
+    "smiles"
+  ],
+  "five_axis_forward_calls_per_seed": 2,
+  "final_confirmation_labels_opened": false,
+  "training_run": false,
+  "training_code_in_package": false,
+  "product_delivered": false,
+  "external_generalization_validated": false,
+  "elapsed_replay_seconds": 15.951190267922357,
+  "environment": {
+    "torch": "2.0.1+cu117",
+    "numpy": "1.26.4",
+    "cuda": "11.7",
+    "gpu": "NVIDIA A100-PCIE-40GB"
+  },
+  "interpretation": "Reproduction of an already-used development benchmark; not an independent blind evaluation."
+}

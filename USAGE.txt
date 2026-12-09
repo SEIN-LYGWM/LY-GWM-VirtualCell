@@ -1,0 +1,78 @@
+LY-GWM A54924h 使用说明
+版本：LYGWM-A54924H-ResearchPreview-0.1.0-dev04051
+许可：LICENSE.txt；自有推理与模型仅限非商业科学研究。
+
+适用任务
+使用固定三种子集成模型预测A549在单药干预约24小时后的群体平均表达变化，
+覆盖2,000个指定基因。支持剂量为10、100、1000、10000 nM。输入为平行匹配
+溶媒对照的表达、药物SMILES与剂量；详见 MODEL_CARD.txt。
+
+安装
+使用Python3.10或更新版本，在仓库根目录或解压后的发行目录运行：
+  python -m pip install -r requirements.txt
+  python -m pip install --no-deps .
+
+模型在安装期间不会运行。依赖范围是安装边界，不代表所有版本数值一致。
+参考回放环境为PyTorch2.0.1+cu117、NumPy1.26.4、CUDA11.7与A100；实际记录
+见 benchmark/replay-report.json。请根据本地硬件单独安装兼容PyTorch/CUDA。
+
+运行新输入
+以下输出目录必须尚不存在：
+  python -m lygwm_infer predict --model . --input examples/engineering-input.json --output my-prediction --device cuda
+
+输出为my-prediction/prediction.csv与metadata.json。CSV含基因ID、输入对照、
+预测表达变化及重建给药表达；元数据含版本、资产哈希、运行环境和适用范围。
+工程样例为真实开发对照与阿司匹林条件，没有声称具备该条件的实测给药答案。
+
+输入JSON字段
+  cell_line: "A549"
+  time_hours: 24
+  dose: 10、100、1000或10000之一
+  dose_unit: "nM"
+  expression_scale: "log1p_CPM_retained_unique_human_genes"
+  smiles: 完整有效的药物SMILES，保留相关立体信息
+  gene_ids: assets/config.json中的2,000个唯一Ensembl基因ID
+  control_log1p_cpm: 与上述基因一一对应的2,000个匹配对照表达值
+  source、sample_id: 可选描述字符串
+
+基因顺序可以与表达值一起重排；缺失、重复、额外或不匹配基因会被拒绝。
+对照表达应从原始计数开始，先汇总匹配溶媒对照群体的计数，在
+assets/config.json中指定的完整57,500基因归一化范围上计算CPM，再进行
+自然对数log1p变换，最后选取指定2,000基因。不要只用目标2,000基因归一化，
+不要将原始计数作为log1pCPM上传，也不要把未测基因填零以凑齐输入。
+不能将5,000 nM作为两个支持剂量之间的默认插值条件。
+
+复跑开发集
+以下命令重放已经用于开发选模的28种药物／220个处理孔：
+  python -m lygwm_infer benchmark --model . --input benchmark/development.npz --output my-benchmark --device cuda --batch-size 32
+
+输出为my-benchmark/report.json与predictions.npz。回放将预测与发布参考值
+比较，绝对容差0.000001、相对容差0。评分先按孔计算2,000基因RMSE，再按药
+平均、药物间等权平均。参考开发RMSE为0.40508079955139237；数值不是准确率
+百分比。数据答案已用于模型比较、选模和检查点选择，复跑不是新的独立盲测。
+实际原始回放报告、全部开发对照及参考环境见 benchmark/replay-report.json。
+
+Python API
+  from lygwm_infer import InferenceModel
+  model = InferenceModel(".", device="cuda")
+  result = model.predict(input_dictionary)
+  ensemble_delta, seed_deltas = model.predict_features(features, controls)
+
+底层API要求已经标准化的[N,2514]特征和对齐的[N,2000]对照。三个种子为
+42、2026、3407；各自按固定均值和尺度重建表达变化，再按此顺序平均预测。
+模型不会拟合或适配输入。图与五维通道映射均参与前向计算。
+
+资产与运行核对
+加载前按model-manifest.json核对各资产SHA256，NPZ采用allow_pickle=False。
+请保留可信发布来源的manifest；资产匹配一个被篡改的manifest本身不能认证
+未知下载。推理仅使用本地已发布资产，不需要服务账号或远程API。
+
+--device cpu只应在与参考输出完成核对后使用。CPU、其他GPU及软件版本需要
+各自做数值核对；存在CPU选项不等于已经验证所有环境的可移植性。参考环境
+中的逐项一致结论见原始回放报告，不外推为所有环境的成功保证。
+
+使用范围
+本版提供同研究A549单药约24小时群体RNA终点的开发证据。独立跨研究泛化
+尚未确认，不能将开发成绩作为临床疗效、连续轨迹或实验因果机制证明。
+使用预测安排后续研究时，请核对实验条件与模型范围。LICENSE.txt规定自有
+资产非商业研究许可；DATA_TERMS.txt说明上游CC-BY数据权利及引用。

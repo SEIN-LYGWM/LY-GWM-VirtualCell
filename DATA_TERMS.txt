@@ -1,0 +1,43 @@
+Source-data terms and attribution
+
+Expression source: scPerturb version 1.4, Zenodo record 13350497.
+https://doi.org/10.5281/zenodo.13350497
+https://zenodo.org/records/13350497
+File: SrivatsanTrapnell2020_sciplex3.h5ad
+Upstream MD5: c9e70629505d98c7ca1a837f62b14e89
+The official Zenodo record identifies this data release as CC-BY-4.0:
+https://creativecommons.org/licenses/by/4.0/
+
+Cite the experimental and harmonization work:
+Srivatsan SR, McFaline-Figueroa JL, Ramani V, et al. Massively multiplex chemical
+transcriptomics at single-cell resolution. Science 367:45-51 (2020).
+https://doi.org/10.1126/science.aax6234
+Peidli S, Green TD, Shen C, et al. scPerturb: harmonized single-cell perturbation
+data. Nature Methods 21:531-540 (2024).
+https://doi.org/10.1038/s41592-023-02144-y
+Peidli S, Green TD, Shen C, et al. scPerturb Single-Cell Perturbation Data: RNA
+and protein h5ad files, version 1.4. Zenodo.
+https://doi.org/10.5281/zenodo.13350497
+
+The benchmark modifies the source by selecting A549, applying author-QC and
+matched-control population aggregation, harmonizing genes, applying log1pCPM
+normalization over the fixed common-gene universe, and selecting 2,000 target
+genes and 28 development compounds. It contains already-exposed development
+inputs and answers, not independent final-test responses or training arrays.
+The original experimental data and these data-derived expression subsets retain
+their upstream CC-BY-4.0 permissions; the company's non-commercial model/software
+license does not remove rights granted by that upstream license.
+
+Original author drug/sample metadata source:
+https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE139944
+Public GEO hosting alone does not give a dataset-specific CC license for every
+submitted item. Cite original source metadata where used; do not relabel the
+whole GEO record, author code or third-party materials with the company license.
+No upstream sci-Plex analysis code is included in this release.
+
+Company inference software, fitted model parameters, model predictions and graph
+are licensed only for non-commercial scientific research under LICENSE.txt
+(LicenseRef-LYGWM-NC-Research-1.0). Dependencies retain their respective licenses.
+The Python source is independently packaged inference, not a training release.
+The engineering example uses a measured development control with an unscored
+aspirin condition; no measured aspirin-treatment answer is claimed.
