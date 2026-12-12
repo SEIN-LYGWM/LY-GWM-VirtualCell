@@ -19,6 +19,43 @@ LY-GWM世界模型研究为架构思想来源之一，借鉴其结构化图表�
 和评分工具，支持研究者复现预测、开展研究。自有代码与模型资产仅限非商业
 科学研究。
 
+论文 V1.2：摘要与下载
+------------------------------------------------------------------------------
+
+**LY-GWM-VirtualCell：结合五维结构化权重与 Graph World Model 的 A549 药物响应预测模型**
+
+TianLiang Ma、Ting Ma、ZhongYuan Ma｜北京市密网信息科技有限公司
+
+论文版本 **V1.2（2026年12月11日）**；配套冻结模型 **0.1.0-dev04051**。
+本仓库公开预印本稿、推理代码及固定权重，支持研究者阅读方法并复跑实验。
+
+**摘要（中文概述）**
+
+我们提出 LY-GWM-VirtualCell，将五维结构化通道权重与基于训练数据构建的基因共响应图结合，
+用于预测 A549 细胞在单药干预约24小时后的群体平均 RNA 表达变化。模型输入匹配溶媒对照
+表达、药物结构和剂量，输出 2,000 个基因的表达变化及重建表达值。每个模型包含
+99,136 个学习参数，发布版本采用三个固定模型的预测平均。
+
+在 sci-Plex3 的 130 种药物、992 个处理孔上训练后，冻结模型在 28 种开发留出药物、
+220 个处理孔上取得药物等权平均孔级 **RMSE 0.4051**，低于零变化参考的 0.4548，
+与所评估常规方法中的最强对照 0.4032 接近。全部 440,000 个基因—实验孔数据对的
+给药后预测表达与实测表达的汇总 Pearson 相关系数为 **0.8451**；该相关系数描述表达值
+的一致性，包含输入对照背景的贡献，不是准确率百分比。独立推理发布包在所记录的 A100
+环境中逐项复现冻结模型的开发集预测。论文提供数学定义、架构对照、真实实验案例和
+复现依据，呈现 LingYang Graph World Model 在生物预测任务中的具体实现。
+本版证据对应同研究的开发验证，任务范围为约24小时单终点表达响应。
+
+**论文下载**
+
+* `论文正文 PDF（19页） <https://github.com/SEIN-LYGWM/LY-GWM-VirtualCell/raw/refs/heads/main/paper/v1.2/LY-GWM-VirtualCell_Manuscript_EN.pdf>`_
+* `补充材料 PDF（8页） <https://github.com/SEIN-LYGWM/LY-GWM-VirtualCell/raw/refs/heads/main/paper/v1.2/Supplementary_Information.pdf>`_
+* `正文＋补充合并 PDF（27页，便于完整阅读） <https://github.com/SEIN-LYGWM/LY-GWM-VirtualCell/raw/refs/heads/main/paper/v1.2/LY-GWM-VirtualCell_Manuscript_with_Supplement.pdf>`_
+* `英文原摘要、引用与版本说明 <paper/v1.2/README.rst>`_
+* `论文文件 SHA256 校验清单 <paper/v1.2/SHA256SUMS.txt>`_
+
+论文正文及原创图表采用 **CC BY-NC 4.0**；推理代码与权重继续采用仓库的非商业科研许可。
+论文 V1.2 是文稿修订号，对应既有冻结模型；后续研发迭代与本版论文、权重分别管理。
+
 模型架构与参数
 ------------------------------------------------------------------------------
 
@@ -89,4 +126,4 @@ CUDA11.7；其他环境请与参考预测核对。完整输入契约见 `USAGE.t
 `Why world models fail under intervention: Ontological–causal separation as a necessary structure <https://doi.org/10.21203/rs.3.rs-8377767/v1>`_.
 Research Square预印本，2025。
 
-本虚拟细胞版本的配套论文将在团队确定题目和内容范围后补充。
+本虚拟细胞版本的配套论文、英文原摘要与引用信息见 `论文 V1.2 <paper/v1.2/README.rst>`_。

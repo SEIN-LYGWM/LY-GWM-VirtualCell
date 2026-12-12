@@ -1,0 +1,48 @@
+{
+  "title": "LY-GWM-VirtualCell: Combining Five-Axis Structured Weights and a Graph World Model for A549 Drug-Response Prediction",
+  "title_zh": "LY-GWM-VirtualCell：结合五维结构化权重与 Graph World Model 的 A549 药物响应预测模型",
+  "authors": [
+    "TianLiang Ma",
+    "Ting Ma",
+    "ZhongYuan Ma"
+  ],
+  "affiliation": "Beijing Miwang Information Technology Co., Ltd., Beijing, China",
+  "manuscript_version": "1.2",
+  "manuscript_date": "2026-12-11",
+  "document_type": "preprint manuscript",
+  "paper_license": "CC-BY-NC-4.0",
+  "model_version": "LYGWM-A54924H-ResearchPreview-0.1.0-dev04051",
+  "inference_snapshot_commit": "d2839f21063db00f79cc06fd0cdba4182ccce0ea",
+  "model_and_inference_changed": false,
+  "benchmark": {
+    "dataset": "sci-Plex3",
+    "partition": "same-study compound-held-out development",
+    "training_compounds": 130,
+    "training_wells": 992,
+    "development_compounds": 28,
+    "development_wells": 220,
+    "genes": 2000,
+    "compound_equal_mean_well_rmse": 0.40508079955139237,
+    "pooled_treated_expression_pearson_r": 0.8451
+  },
+  "artifacts": [
+    {
+      "file": "LY-GWM-VirtualCell_Manuscript_EN.pdf",
+      "pages": 19,
+      "bytes": 429894,
+      "sha256": "4bb6388a7d87c5f55944d922a2448a5826a63fc106bc206e1d37f204e7a7673c"
+    },
+    {
+      "file": "Supplementary_Information.pdf",
+      "pages": 8,
+      "bytes": 305004,
+      "sha256": "83102270fb994233e8486e990155f669a4bad1bf557981c72d464036926dea6a"
+    },
+    {
+      "file": "LY-GWM-VirtualCell_Manuscript_with_Supplement.pdf",
+      "pages": 27,
+      "bytes": 757626,
+      "sha256": "5fe81d8fc28209814f88fd02a64e16b0f2ec57498256a3e9732bbea3617fdc25"
+    }
+  ]
+}

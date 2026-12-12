@@ -1,0 +1,18 @@
+Paper license — LY-GWM-VirtualCell, manuscript version 1.2
+
+Copyright 2026 TianLiang Ma, Ting Ma, ZhongYuan Ma.
+
+The manuscript text and original manuscript figures are licensed under
+Creative Commons Attribution–NonCommercial 4.0 International (CC BY-NC 4.0).
+
+License summary: https://creativecommons.org/licenses/by-nc/4.0/
+Full legal code: https://creativecommons.org/licenses/by-nc/4.0/legalcode.en
+
+Attribute the authors and article title, link to the license, and indicate
+changes. Commercial permission is not granted by this license. Consult the
+full legal code for all terms. Third-party materials retain their original
+rights and are not relicensed by this notice.
+
+The inference code and model weights elsewhere in this repository remain
+under LY-GWM Non-Commercial Research License 1.0 (see root LICENSE.txt).
+The paper license does not replace or amend the model/software license.
